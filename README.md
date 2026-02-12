@@ -1,4 +1,4 @@
-# Favorite Claude Skills
+# Claude Configs
 
 This repo contains my Claude skill files and other plugins I use to extend Claude Code's capabilities across design, documents, development, and more.
 
