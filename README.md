@@ -2,6 +2,11 @@
 
 This repo contains my Claude skill files and other plugins I use to extend Claude Code's capabilities across design, documents, development, and more.
 
+## Links
+The skills here are sourced from:
+- https://github.com/anthropics/skills
+- https://github.com/kepano/obsidian-skills
+
 ## Skills
 
 | Skill | Description |
